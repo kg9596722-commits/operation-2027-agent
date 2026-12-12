@@ -1,0 +1,14 @@
+{
+  "name": "Operation 2027 Personal Voice AI Agent",
+  "short_name": "Operation 2027",
+  "description": "Personal voice assistant and task manager",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}
