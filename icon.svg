@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="112" fill="#101827"/>
-<circle cx="256" cy="220" r="130" fill="#1c9f78"/>
-<circle cx="256" cy="220" r="92" fill="#8affcf"/>
-<rect x="220" y="110" width="72" height="170" rx="36" fill="#0b3028"/>
-<path d="M160 230a96 96 0 0 0 192 0" fill="none" stroke="#0b3028" stroke-width="24" stroke-linecap="round"/>
-<path d="M256 326v52m-58 0h116" stroke="#38d996" stroke-width="24" stroke-linecap="round"/>
-<text x="256" y="455" font-size="44" font-family="Arial" font-weight="bold" text-anchor="middle" fill="#f3f7fc">2027</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="28" fill="#101827"/><path d="M72 10 29 72h28l-5 46 47-68H70z" fill="#69a7ff"/></svg>
